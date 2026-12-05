@@ -1,18 +1,15 @@
-# SOBRE: 
+# Sobre mim
 
-Oi! Meu nome é **Thiago Souza**, tenho 27 anos, natural de Recife e atuo como advogado, mas estou trabalhando duro para em breve transcionar de área e migrar para o universo da programação! No momento estou focando na área de front-end web development mas também tenho conhecimento na área de back-end.
+Olá! Meu nome é **Thiago Souza**, tenho 32 anos e sou natural de Recife. Atuo no desenvolvimento de **fluxos e automações voltados ao setor jurídico**, unindo minha experiência prévia como advogado ao desenvolvimento de software, com foco principal em **Front-end** e fundamentos de **Back-end**.
 
-Atualmente tenho conhecimento em:
-- Python
-- Java
-- Javascript <span style='font-size:100px;'>&#128151;</span> 
-- CSS & HTML 
-- Uma **noçãozinha** de banco de dados 
+### Stack e Competências Técnicas
+- **Desenvolvimento Web:** JavaScript, HTML5 e CSS3
+- **Linguagens de Programação:** Python e Java
+- **Automação de Processos:** Arquitetura e desenvolvimento de fluxos automatizados e integrações para operações jurídicas
+- **Banco de Dados:** Fundamentos de modelagem relacional e consultas
+- **Engenharia Assistida por IA:** Uso estratégico de agentes e LLMs (**Claude Code**, **Gemini**) no ciclo de desenvolvimento para aceleração de entregas, refatoração, análise de código e construção de automações inteligentes
 
-## Curiosidades: 
-
-- Atualmente meu hobby principal tem sido streamar na [twitch](https://twitch.tv/ticoticoliro), me segue lá se curtir uns joguinhos :)
-- Sou fluente em **inglês**, *desenrolo* um **espanhol** e atualmente estou aprendendo **japonês**. 
-
-
-
+### Idiomas
+- **Inglês:** Fluente
+- **Espanhol:** Intermediário
+- **Japonês:** Básico (em aprendizado)
