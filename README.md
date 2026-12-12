@@ -7,7 +7,7 @@ Olá! Meu nome é **Thiago Souza**, tenho 32 anos e sou natural de Recife. Atuo 
 - **Linguagens de Programação:** Python e Java
 - **Automação de Processos:** Arquitetura e desenvolvimento de fluxos automatizados e integrações para operações jurídicas
 - **Banco de Dados:** Fundamentos de modelagem relacional e consultas
-- **Engenharia Assistida por IA:** Uso estratégico de agentes e LLMs (**Claude Code**, **Gemini**) no ciclo de desenvolvimento para aceleração de entregas, refatoração, análise de código e construção de automações inteligentes
+
 
 ### Idiomas
 - **Inglês:** Fluente
